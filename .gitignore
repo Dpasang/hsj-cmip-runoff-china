@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Analysis outputs — not part of the repository
+out/
+*.npy
+
+# Shapefile sidecars that change on open
+*.sr.lock
+*.lock
+*.qix
+*.sbn
+*.sbx
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# FGDC metadata sidecars (contain local machine paths)
+*.shp.xml

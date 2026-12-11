@@ -1,0 +1,7 @@
+* text=auto eol=lf
+
+*.shp binary
+*.shx binary
+*.dbf binary
+*.prj text
+*.cpg text
